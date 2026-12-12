@@ -1,0 +1,22 @@
+{
+ "serie": "ipca",
+ "codigo_sgs": 433,
+ "extraido_em": "2026-12-12T10:54:48+00:00",
+ "periodo_inicio": "2026-09-21",
+ "periodo_fim": "2026-12-12",
+ "quantidade": 3,
+ "registros": [
+  {
+   "data": "01/09/2026",
+   "valor": "0.82"
+  },
+  {
+   "data": "01/10/2026",
+   "valor": "0.14"
+  },
+  {
+   "data": "01/11/2026",
+   "valor": "0.36"
+  }
+ ]
+}
