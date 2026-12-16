@@ -10,15 +10,15 @@ publica os indicadores neste README. Roda **sozinho todo dia útil** via GitHub 
 ## Indicadores (atualizado automaticamente)
 
 <!-- INDICADORES:INICIO -->
-_Última execução do pipeline: 12/12/2026_
+_Última execução do pipeline: 16/12/2026_
 
 | Indicador | Último valor | Referência |
 |---|---|---|
-| Dólar americano (venda) | 5,7407 R$ | 11/12/2026 |
-| Euro (venda) | 6,1919 R$ | 11/12/2026 |
-| Meta da taxa Selic (Copom) | 13,75 % a.a. | 12/12/2026 |
+| Dólar americano (venda) | 5,7868 R$ | 15/12/2026 |
+| Euro (venda) | 6,2208 R$ | 15/12/2026 |
+| Meta da taxa Selic (Copom) | 13,75 % a.a. | 16/12/2026 |
 | IPCA - variação mensal | 0,36 % | 11/2026 |
-| Variação do dólar no ano | 4,33 % | desde 31/12 do ano anterior |
+| Variação do dólar no ano | 5,17 % | desde 31/12 do ano anterior |
 | IPCA acumulado em 12 meses | 4,82 % | até 2026-11 |
 | Juro real aproximado (Selic − IPCA 12m) | 8,52 % a.a. | 2026-11 |
 
@@ -26,7 +26,7 @@ _Última execução do pipeline: 12/12/2026_
 
 | Mês | Dólar médio | Euro médio | Selic meta | IPCA mês | IPCA 12m |
 |---|---|---|---|---|---|
-| 2026-12 | 5,6737 | 6,1522 | 13,75 | — | — |
+| 2026-12 | 5,6926 | 6,1624 | 13,75 | — | — |
 | 2026-11 | 5,6645 | 6,2574 | 13,75 | 0,36 | 4,82 |
 | 2026-10 | 5,1294 | 5,7437 | 13,75 | 0,14 | 4,63 |
 | 2026-09 | 5,1447 | 5,9186 | 13,75 | 0,82 | 4,58 |
