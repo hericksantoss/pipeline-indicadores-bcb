@@ -10,13 +10,13 @@ publica os indicadores neste README. Roda **sozinho todo dia útil** via GitHub 
 ## Indicadores (atualizado automaticamente)
 
 <!-- INDICADORES:INICIO -->
-_Última execução do pipeline: 01/01/2027_
+_Última execução do pipeline: 02/01/2027_
 
 | Indicador | Último valor | Referência |
 |---|---|---|
 | Dólar americano (venda) | 5,6768 R$ | 31/12/2026 |
 | Euro (venda) | 6,0106 R$ | 31/12/2026 |
-| Meta da taxa Selic (Copom) | 13,75 % a.a. | 01/01/2027 |
+| Meta da taxa Selic (Copom) | 13,75 % a.a. | 02/01/2027 |
 | IPCA - variação mensal | 0,36 % | 11/2026 |
 | Variação do dólar no ano | 3,17 % | desde 31/12 do ano anterior |
 | IPCA acumulado em 12 meses | 4,82 % | até 2026-11 |
